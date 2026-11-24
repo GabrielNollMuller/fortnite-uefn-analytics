@@ -1,0 +1,31 @@
+# Contexto e memória do projeto (local, não versionar)
+/Fortnite-UEFN/
+
+# Dados: não versionar (volume e privacidade do criador)
+dados/**
+!dados/**/
+!dados/**/.gitkeep
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Exportações grandes
+*.parquet
+*.xlsx
+*.csv
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
