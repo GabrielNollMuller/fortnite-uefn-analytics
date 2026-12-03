@@ -25,7 +25,7 @@ Como a API guarda só 7 dias, a **coleta precisa ser diária**.
 ## Fluxo
 
 ```
-coleta diária (API) → dados/brutos → tratamento → dados/tratados → análise → relatorios/
+coleta diária (API) → dados/coletas → src/coleta/processar_coletas.py → dados/brutos + dados/tratados → análise → relatorios/
 ```
 
 ## Estrutura
@@ -33,6 +33,7 @@ coleta diária (API) → dados/brutos → tratamento → dados/tratados → aná
 ```
 fortnite-uefn-analytics/
 ├── dados/
+│   ├── coletas/       # exportações da coleta pelo navegador (não versionado)
 │   ├── brutos/        # respostas da API como vieram (não versionado)
 │   └── tratados/   # dados tratados (não versionado)
 ├── src/
